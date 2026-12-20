@@ -1,0 +1,47 @@
+1D array shape: (120,)
+Matrix shape  : (30, 4)
+Weekly view (4,7,4): (4, 7, 4)
+Alt view requested (3,10,4) on first 30 days: (3, 10, 4)
+
+Invalid cells found: 3
+Store medians used: [600. 575. 621. 617.]
+
+--- Column-wise (per store) ---
+Sum   : [17685. 18399. 18911. 18285.]
+Mean  : [589.5  613.3  630.37 609.5 ]
+Std   : [219.05 205.82 196.53 240.2 ]
+Argmax (best day index): [20 11 16  2]
+
+--- Row-wise (per day) ---
+First 5 daily totals: [2364. 2457. 2237. 2964. 2343.]
+Best store per day (first 5): [1 1 3 3 2]
+
+Week 2, all stores (days 8-14):
+ [[636. 554. 560. 381.]
+ [273. 643. 910. 251.]
+ [886. 862. 421. 705.]
+ [332. 806. 621. 483.]
+ [254. 976. 556. 914.]
+ [742. 822. 807. 355.]
+ [491. 573. 598. 235.]]
+Store 3 (index 2), first 7 days: [723. 268. 621. 773. 871. 346. 521.]
+Last-week, store 1 & 4:
+ [[873. 430.]
+ [391. 311.]
+ [866. 205.]
+ [837. 731.]
+ [577. 824.]
+ [644. 654.]
+ [229. 291.]]
+Dekad view (3,10,4) -> mean per dekad per store:
+ [[579.6 612.7 601.4 681.2]
+ [521.7 601.4 702.9 586.9]
+ [667.2 625.8 586.8 560.4]]
+
+90th percentile = 874.30; outliers count = 12
+Outlier values: [980. 976. 974. 952. 941. 938. 924. 918. 914. 910. 886. 886.]
+First 5 outlier positions (day, store): [(np.int64(2), np.int64(2)), (np.int64(3), np.int64(4)), (np.int64(6), np.int64(4)), (np.int64(9), np.int64(3)), (np.int64(10), np.int64(1))]
+
+Day 1 percentage share per store: [11.46 34.64 30.58 23.31] sum = 100.0
+Day 1 after store-wise tax: [284.55 917.28 853.14 595.08]
+Z-score mean per store (~0): [-0.  0. -0. -0.]

@@ -1,0 +1,114 @@
+RAW DATA: (18, 7)
+    Order_ID       Date Region     Category   Product  Units_Sold  Unit_Price
+0       1001 2026-01-05  North  Electronics    Laptop         5.0     55000.0
+1       1002 2026-01-08  South    Furniture     Chair        12.0      3500.0
+2       1003 2026-01-11   East   Stationery   Pen Box       100.0       120.0
+3       1004 2026-01-14   West  Electronics     Phone         8.0     25000.0
+4       1005 2026-01-17  North    Furniture      Desk         4.0     12000.0
+5       1006 2026-01-20  South   Stationery  Notebook       150.0        60.0
+6       1007 2026-01-23   East  Electronics    Tablet         NaN     30000.0
+7       1008 2026-01-26   West    Furniture     Shelf         7.0      4500.0
+8       1009 2026-01-29  North   Stationery    Marker        90.0        45.0
+9       1010 2026-02-01    NaN  Electronics   Monitor         6.0         NaN
+10      1011 2026-02-04   East          NaN      Sofa         3.0     25000.0
+11      1012 2026-02-07   West   Stationery   Stapler        60.0       150.0
+12      1013 2026-02-10  North  Electronics    Camera         4.0     40000.0
+13      1014 2026-02-13  South    Furniture     Table         9.0      9000.0
+14      1015 2026-02-16   East   Stationery    Folder        80.0        35.0
+15      1016 2026-02-19   West  Electronics   Speaker        11.0      3000.0
+16      1003 2026-01-11   East   Stationery   Pen Box       100.0       120.0
+17      1006 2026-01-20  South   Stationery  Notebook       150.0        60.0
+
+Missing values:
+ Order_ID      0
+Date          0
+Region        1
+Category      1
+Product       0
+Units_Sold    1
+Unit_Price    1
+dtype: int64
+Duplicate rows: 2
+
+After removing duplicates: (16, 7)
+Missing after imputation: 0
+
+CLEANED DATA:
+                Date Region     Category   Product  Units_Sold  Unit_Price  Total_Sales  Discount_Pct  Net_Sales
+Order_ID                                                                                                       
+1001     2026-01-05  North  Electronics    Laptop         5.0     55000.0     275000.0          0.10   247500.0
+1002     2026-01-08  South    Furniture     Chair        12.0      3500.0      42000.0           NaN    42000.0
+1003     2026-01-11   East   Stationery   Pen Box       100.0       120.0      12000.0           NaN    12000.0
+1004     2026-01-14   West  Electronics     Phone         8.0     25000.0     200000.0          0.05   190000.0
+1005     2026-01-17  North    Furniture      Desk         4.0     12000.0      48000.0           NaN    48000.0
+1006     2026-01-20  South   Stationery  Notebook       150.0        60.0       9000.0           NaN     9000.0
+1007     2026-01-23   East  Electronics    Tablet         9.0     30000.0     270000.0           NaN   270000.0
+1008     2026-01-26   West    Furniture     Shelf         7.0      4500.0      31500.0           NaN    31500.0
+1009     2026-01-29  North   Stationery    Marker        90.0        45.0       4050.0           NaN     4050.0
+1010     2026-02-01   East  Electronics   Monitor         6.0      4500.0      27000.0           NaN    27000.0
+1011     2026-02-04   East  Electronics      Sofa         3.0     25000.0      75000.0           NaN    75000.0
+1012     2026-02-07   West   Stationery   Stapler        60.0       150.0       9000.0           NaN     9000.0
+1013     2026-02-10  North  Electronics    Camera         4.0     40000.0     160000.0          0.08   147200.0
+1014     2026-02-13  South    Furniture     Table         9.0      9000.0      81000.0           NaN    81000.0
+1015     2026-02-16   East   Stationery    Folder        80.0        35.0       2800.0           NaN     2800.0
+1016     2026-02-19   West  Electronics   Speaker        11.0      3000.0      33000.0           NaN    33000.0
+
+loc  -> orders 1001-1005, selected cols:
+          Region  Product  Total_Sales
+Order_ID                             
+1001      North   Laptop     275000.0
+1002      South    Chair      42000.0
+1003       East  Pen Box      12000.0
+1004       West    Phone     200000.0
+1005      North     Desk      48000.0
+
+iloc -> first 3 rows, cols 2-5:
+              Category  Product  Units_Sold  Unit_Price
+Order_ID                                              
+1001      Electronics   Laptop         5.0     55000.0
+1002        Furniture    Chair        12.0      3500.0
+1003       Stationery  Pen Box       100.0       120.0
+
+loc filter -> Electronics with Total_Sales > 100000:
+          Product Region  Total_Sales
+Order_ID                            
+1001      Laptop  North     275000.0
+1004       Phone   West     200000.0
+1007      Tablet   East     270000.0
+1013      Camera  North     160000.0
+
+Summary by Region:
+              sum      mean  count
+Region                           
+East    386800.0   77360.0      5
+North   487050.0  121762.5      4
+South   132000.0   44000.0      3
+West    273500.0   68375.0      4
+
+Summary by Category:
+                    sum       mean  count
+Category                                
+Electronics  1040000.0  148571.43      7
+Furniture     202500.0   50625.00      4
+Stationery     36850.0    7370.00      5
+
+Region x Category (sum):
+ Category  Electronics  Furniture  Stationery
+Region                                      
+East         372000.0        0.0     14800.0
+North        435000.0    48000.0      4050.0
+South             0.0   123000.0      9000.0
+West         233000.0    31500.0      9000.0
+
+describe():
+        Units_Sold  Unit_Price  Total_Sales
+count       16.00       16.00        16.00
+mean        34.88    13244.38     79959.38
+std         46.03    16842.76     93531.98
+min          3.00       35.00      2800.00
+25%          5.75      142.50     11250.00
+50%          9.00     4500.00     37500.00
+75%         65.00    25000.00    100750.00
+max        150.00    55000.00    275000.00
+
+Saved: sales_cleaned.csv

@@ -1,0 +1,58 @@
+Number of students: 4
+
+Student 1
+  Roll no: 1
+  Name   : Amit Sharma
+  Marks in subject 1 (0-100): 80
+  Marks in subject 2 (0-100): 70
+  Marks in subject 3 (0-100): 90
+  Marks in subject 4 (0-100): 85
+
+Student 2
+  Roll no: 2
+  Name   : Riya Singh
+  Marks in subject 1 (0-100): 95
+  Marks in subject 2 (0-100): 92
+  Marks in subject 3 (0-100): 88
+  Marks in subject 4 (0-100): 99
+
+Student 3
+  Roll no: 3
+  Name   : Sam Verma
+  Marks in subject 1 (0-100): 30
+  Marks in subject 2 (0-100): 45
+  Marks in subject 3 (0-100): 50
+  Marks in subject 4 (0-100): 60
+
+Student 4
+  Roll no: 4
+  Name   : Neha Gupta
+  Marks in subject 1 (0-100): 72
+  Marks in subject 2 (0-100): 65
+  Marks in subject 3 (0-100): 58
+  Marks in subject 4 (0-100): 70
+
+==============================================================
+Roll  Name              Total   Percent   Grade
+==============================================================
+1     Amit Sharma         325    81.25%       B
+2     Riya Singh          374    93.50%       A
+3     Sam Verma           185    46.25%       D
+4     Neha Gupta          265    66.25%       C
+
+Class Topper  : Riya Singh (93.50%)
+Lowest Scorer : Sam Verma (46.25%)
+
+Subject-wise averages:
+  Subject 1: 69.25
+  Subject 2: 68.00
+  Subject 3: 71.50
+  Subject 4: 78.50
+
+Students passing all subjects (>= 40): 3
+
+Ranked names (by percentage): ('Riya Singh', 'Amit Sharma', 'Neha Gupta', 'Sam Verma')
+  Rank 1: Riya Singh
+  Rank 2: Amit Sharma
+  Rank 3: Neha Gupta
+  Rank 4: Sam Verma

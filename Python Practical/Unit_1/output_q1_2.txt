@@ -1,0 +1,26 @@
+Enter a multi-word paragraph: Madam saw a level car. Mail ravi.kumar@gmail.com or 9876543210!
+Enter a candidate password: Pass@word12
+
+==================================================
+TEXT FORENSICS REPORT
+==================================================
+Word count     : 9
+Sentence count : 4
+
+Character breakdown:
+  Uppercase: 2 | Lowercase: 38 | Digits: 10 | Special: 5 | Spaces: 8
+
+Palindrome words : ['level', 'madam']
+Reversed words   : madaM was a level .rac liaM moc.liamg@ramuk.ivar ro !0123456789
+Reversed text    : !0123456789 ro moc.liamg@ramuk.ivar liaM .rac level a was madaM
+Masked preview   : Madam saw a level car. Mail r*********@gmail.com or 98******10!
+
+--------------------------------------------------
+PASSWORD POLICY AUDIT
+--------------------------------------------------
+  [PASS] Length >= 10
+  [PASS] Has upper AND lower case
+  [PASS] Has a digit
+  [PASS] Has a symbol
+  [PASS] No spaces
+Strength score: 5/5 (Very Strong)

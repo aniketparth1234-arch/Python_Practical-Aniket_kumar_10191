@@ -1,0 +1,78 @@
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 1
+First number : 12
+Second number: 8
+  Result: 12.0 + 8.0 = 20.0
+  [Audit] success=True | valid calculations stored: 1
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 4
+First number : 10
+Second number: 0
+  ZeroDivisionError: division by zero is not allowed
+  [Audit] success=False | valid calculations stored: 1
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 6
+Number: -9
+  NegativeSqrtError: Cannot take square root of a negative number
+  [Audit] success=False | valid calculations stored: 1
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 6
+Number: 16
+  Result: sqrt(16.0) = 4.0
+  [Audit] success=True | valid calculations stored: 2
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 7
+Number: -1
+Base (blank for natural log): 
+  ValueError: invalid input or math domain error -> math domain error
+  [Audit] success=False | valid calculations stored: 2
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 7
+Number: 100
+Base (blank for natural log): 10
+  Result: log(100.0, base 10) = 2.0
+  [Audit] success=True | valid calculations stored: 3
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 5
+First number : 10
+Second number: 1000
+  OverflowError: result too large
+  [Audit] success=False | valid calculations stored: 3
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 8
+Angle in degrees: 30
+  Result: sin(30.0 deg) = 0.49999999999999994
+  [Audit] success=True | valid calculations stored: 4
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 9
+Angle in degrees: 60
+  Result: cos(60.0 deg) = 0.5000000000000001
+  [Audit] success=True | valid calculations stored: 5
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 1
+First number : abc
+  ValueError: invalid input or math domain error -> could not convert string to float: 'abc'
+  [Audit] success=False | valid calculations stored: 5
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 11
+--- History ---
+1. 12.0 + 8.0 = 20.0
+2. sqrt(16.0) = 4.0
+3. log(100.0, base 10) = 2.0
+4. sin(30.0 deg) = 0.49999999999999994
+5. cos(60.0 deg) = 0.5000000000000001
+
+1.Add 2.Sub 3.Mul 4.Div 5.Power 6.Sqrt 7.Log 8.Sin 9.Cos 10.Tan 11.History 0.Exit
+Choice: 0
+Goodbye!

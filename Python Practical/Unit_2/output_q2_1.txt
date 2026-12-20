@@ -1,0 +1,71 @@
+
+1. Show inventory  2. Add to cart  3. Checkout  4. Exit
+Choice: 1
+
+Code   Name          Category         Price  Stock
+--------------------------------------------------
+P101   Notebook      Stationery       60.00    100
+P102   Pen Pack      Stationery      120.00     50
+P201   Rice 5kg      Grocery         450.00     30
+P202   Olive Oil     Grocery         780.00     15
+P301   Headphones    Electronics    1999.00      8
+P302   Power Bank    Electronics    1499.00     10
+
+1. Show inventory  2. Add to cart  3. Checkout  4. Exit
+Choice: 2
+Product code: P101
+Quantity: 10
+  Added 10 x Notebook
+
+1. Show inventory  2. Add to cart  3. Checkout  4. Exit
+Choice: 2
+Product code: P999
+  Invalid product code.
+
+1. Show inventory  2. Add to cart  3. Checkout  4. Exit
+Choice: 2
+Product code: P302
+Quantity: 2
+  Added 2 x Power Bank
+
+1. Show inventory  2. Add to cart  3. Checkout  4. Exit
+Choice: 2
+Product code: P301
+Quantity: 50
+  Invalid quantity (available stock: 8).
+
+1. Show inventory  2. Add to cart  3. Checkout  4. Exit
+Choice: 1
+
+Code   Name          Category         Price  Stock
+--------------------------------------------------
+P101   Notebook      Stationery       60.00     90
+P102   Pen Pack      Stationery      120.00     50
+P201   Rice 5kg      Grocery         450.00     30
+P202   Olive Oil     Grocery         780.00     15
+P301   Headphones    Electronics    1999.00      8
+P302   Power Bank    Electronics    1499.00      8
+
+1. Show inventory  2. Add to cart  3. Checkout  4. Exit
+Choice: 3
+
+====================================================
+                 INVOICE
+  Date/Time: 20-12-2026 14:34:03
+====================================================
+Item              Qty      Rate      Amount
+Notebook           10     60.00      600.00
+Power Bank          2   1499.00     2998.00
+----------------------------------------------------
+Subtotal                                Rs. 3,598.00
+Discount                                 -Rs. 359.80
+GST (18%)                                 Rs. 582.88
+GRAND TOTAL                             Rs. 3,822.00
+====================================================
+Unique categories purchased: ['Electronics', 'Stationery']
+Promo items bought         : ['P302']
+Promo items not yet bought : ['P102', 'P202']
+
+1. Show inventory  2. Add to cart  3. Checkout  4. Exit
+Choice: 4
+Thank you!

@@ -1,0 +1,81 @@
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 1
+New account number (format AC123456): AC111111
+Holder name: Asha
+Opening balance: 5000
+Account created.
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 1
+New account number (format AC123456): AC222222
+Holder name: Rahul
+Opening balance: 100
+Account created.
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 2
+Account number: AC111111
+Amount: 500
+Deposited.
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 3
+Account number: AC222222
+Amount: 1000
+Error: Insufficient funds (balance: 100.00)
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 4
+From account: AC111111
+To account  : AC222222
+Amount: 750
+Transfer successful.
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 1
+New account number (format AC123456): BAD1
+Error: Invalid format. Use AC followed by 6 digits
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 7
+New rate %: 5.5
+Interest rate updated.
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 5
+[AC111111] Asha         Balance: 4,750.00
+[AC222222] Rahul        Balance: 850.00
+Total accounts: 2 | Interest rate: 5.5%
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 6
+Account number: AC111111
+
+History for AC111111 (Asha)
+  OPEN            5000.00  balance=   5000.00  
+  DEPOSIT          500.00  balance=   5500.00  
+  TRANSFER-OUT     750.00  balance=   4750.00  to AC222222
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 6
+Account number: AC222222
+
+History for AC222222 (Rahul)
+  OPEN             100.00  balance=    100.00  
+  TRANSFER-IN      750.00  balance=    850.00  from AC111111
+
+===== BANK MENU =====
+1.Create 2.Deposit 3.Withdraw 4.Transfer 5.Show all 6.History 7.Set interest rate 8.Exit
+Choice: 8
+Goodbye!

@@ -1,0 +1,88 @@
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 1
+9780132350884   Clean Code                Robert Martin       Available
+9780134494166   Clean Architecture        Robert Martin       Available
+9780596007126   Head First Design         Eric Freeman        Available
+9781491957660   Fluent Python             Luciano Ramalho     Available
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 2
+Title/author keyword: clean
+9780132350884   Clean Code                Robert Martin       Available
+9780134494166   Clean Architecture        Robert Martin       Available
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 3
+Member ID: M01
+ISBN: 9780132350884
+Issued. Due date: 2027-01-03
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 3
+Member ID: M02
+ISBN: 9780132350884
+Error: 'Clean Code' is currently unavailable
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 4
+Member ID: M01
+ISBN: 9780132350884
+Days after today the book is returned (0 = today): 20
+Returned. Fine charged: Rs.30.00
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 3
+Member ID: M01
+ISBN: 9780134494166
+Error: Asha has unpaid fine Rs.30.00
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 5
+Member ID: M01
+M01 Asha | borrowed=0 | fine=Rs.30.00
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 6
+Member ID: M01
+Paid Rs.30.00
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 3
+Member ID: M01
+ISBN: 9780134494166
+Issued. Due date: 2027-01-03
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 7
+New loan days: 10
+Default loan days: 10
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 8
+2026-12-20 | Added book 'Clean Code'
+2026-12-20 | Added book 'Clean Architecture'
+2026-12-20 | Added book 'Head First Design'
+2026-12-20 | Added book 'Fluent Python'
+2026-12-20 | Registered member Asha
+2026-12-20 | Registered member Rahul
+2026-12-20 | ISSUE 'Clean Code' to Asha, due 2027-01-03
+2026-12-20 | RETURN 'Clean Code' by Asha, late days=6, fine=Rs.30.00
+2026-12-20 | FINE PAID Rs.30.00 by Asha
+2026-12-20 | ISSUE 'Clean Architecture' to Asha, due 2027-01-03
+
+===== LIBRARY MENU =====
+1.List books 2.Search 3.Issue 4.Return 5.Member info 6.Pay fine 7.Set loan days 8.Transaction log 9.Exit
+Choice: 9
+Goodbye!
